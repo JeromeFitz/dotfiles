@@ -50,7 +50,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1"
+      "version": "26.14.0"
     }
   },
   "packageManager": "pnpm@12.23.0"
