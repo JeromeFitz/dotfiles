@@ -44,7 +44,7 @@
     "ccommit": "4.2.4",
     "dotenv": "18.0.10",
     "is-ci": "4.1.0",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "oxlint": "1.96.0"
   },
   "devEngines": {
