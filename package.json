@@ -45,7 +45,7 @@
     "dotenv": "18.0.10",
     "is-ci": "4.1.0",
     "oxfmt": "0.84.0",
-    "oxlint": "1.98.0"
+    "oxlint": "1.99.0"
   },
   "devEngines": {
     "runtime": {
