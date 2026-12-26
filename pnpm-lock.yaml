@@ -204,8 +204,8 @@ importers:
         specifier: 5.2.0
         version: 5.2.0(lodash-es@4.18.1)
       '@jeromefitz/release-notes-generator':
-        specifier: 4.2.2
-        version: 4.2.2(lodash-es@4.18.1)
+        specifier: 4.2.3
+        version: 4.2.3(lodash-es@4.18.1)
       '@jeromefitz/semantic':
         specifier: 12.2.3
         version: 12.2.3(@jeromefitz/conventional-gitmoji@5.2.0(lodash-es@4.18.1))(supports-color@7.2.0)
@@ -260,8 +260,8 @@ packages:
     peerDependencies:
       lodash-es: ^4.18.0
 
-  '@jeromefitz/release-notes-generator@4.2.2':
-    resolution: {integrity: sha512-oXgb+4bFFXjM5hcyzq7oU12cXiebWF0TmI/pUCGsHLUNF+kskaMGgFutP4Z+L2/gF3BLazxG430aVyyNh4ki4g==}
+  '@jeromefitz/release-notes-generator@4.2.3':
+    resolution: {integrity: sha512-bSEdezyvNyutaNodsd5ysx8WyyTWXWKtqYrZ1QPZFIGAXhHrfTbPoQaifY8ON7Pzz3XL+yCrlSO3kgU9B8Bjig==}
     engines: {node: '>=24'}
     peerDependencies:
       lodash-es: ^4.18.0
@@ -643,8 +643,8 @@ packages:
     resolution: {integrity: sha512-KxXvfapcixpz6rVEB6HPjOUZT22yN6v0vI0urQSk1L8MlEWPDFCZkhw2xmkyoTGYeFw7tWTZd7e3lVzRZRN/EA==}
     engines: {node: '>=18'}
 
-  '@simple-libs/stream-utils@2.0.0':
-    resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
+  '@simple-libs/stream-utils@2.0.1':
+    resolution: {integrity: sha512-9UmAXNphfTtCuaecuE3TSfLxRL2v5Tc2N9DrAtGP0Zr/y6z3m3F/LytrO+8OvuxgV+W0vMrp2y7cOQEHmJAq3g==}
     engines: {node: '>=22'}
 
   '@sindresorhus/is@4.6.0':
@@ -859,8 +859,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  conventional-commits-parser@7.1.2:
-    resolution: {integrity: sha512-O+x4N2yH+ijvqWlIyTHsXTAP+algNWgGbjY2duCe8w2vUMvUB95cLRslCPfTMQyLAKlet3bhZTdu6ozn4M+QJQ==}
+  conventional-commits-parser@7.1.6:
+    resolution: {integrity: sha512-24xPCpLfsfrvxODfeEQAWy075a3+3hmi2ROWTk8yTS9vM61gI2xhjDJzWAf/gfMG1dp+s9YipCbKAewD+QjBVA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1953,11 +1953,11 @@ snapshots:
       lodash-es: 4.18.1
       title: 4.0.1
 
-  '@jeromefitz/release-notes-generator@4.2.2(lodash-es@4.18.1)':
+  '@jeromefitz/release-notes-generator@4.2.3(lodash-es@4.18.1)':
     dependencies:
       '@octokit/rest': 22.0.1
       conventional-commits-filter: 6.0.1
-      conventional-commits-parser: 7.1.2
+      conventional-commits-parser: 7.1.6
       date-fns: 4.4.0
       lodash-es: 4.18.1
       read-package-up: 12.0.0
@@ -2277,7 +2277,7 @@ snapshots:
 
   '@simple-libs/stream-utils@1.2.0': {}
 
-  '@simple-libs/stream-utils@2.0.0': {}
+  '@simple-libs/stream-utils@2.0.1': {}
 
   '@sindresorhus/is@4.6.0': {}
 
@@ -2466,9 +2466,9 @@ snapshots:
       '@simple-libs/stream-utils': 1.2.0
       meow: 13.2.0
 
-  conventional-commits-parser@7.1.2:
+  conventional-commits-parser@7.1.6:
     dependencies:
-      '@simple-libs/stream-utils': 2.0.0
+      '@simple-libs/stream-utils': 2.0.1
       argue-cli: 3.1.0
 
   convert-hrtime@5.0.0: {}
