@@ -12,7 +12,7 @@ overrides:
   undici@^7.0.0: ^7.30.5
   undici@^8.0.0: ^8.14.1
 patchedDependencies:
-  "@semantic-release/commit-analyzer@13.0.1": patches/@semantic-release__commit-analyzer@13.0.0.patch
+  "@semantic-release/commit-analyzer@14.0.0": patches/@semantic-release__commit-analyzer@14.0.0.patch
 publicHoistPattern:
   - "*ccommit*"
   - "*eslint*"
