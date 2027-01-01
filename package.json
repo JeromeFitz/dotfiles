@@ -47,7 +47,7 @@
     "is-ci": "4.1.0",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
-    "turbo": "2.11.18"
+    "turbo": "2.11.19"
   },
   "devEngines": {
     "runtime": {
